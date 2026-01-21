@@ -1,0 +1,1411 @@
+{
+  "financial_reports": [
+    {
+      "symbol": "FPT",
+      "company_name": "fpt",
+      "report_name": "fpt_bctc",
+      "report_type": "annual",
+      "report_year": null,
+      "report_quarter": null,
+      "is_audited": 0,
+      "is_reviewed": 0,
+      "report_url": "C:/Users/Admin/Downloads/FPT_BCTC_2023.pdf"
+    }
+  ],
+  "balance_sheet_items": [
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "100",
+      "item_value": 45535942846453,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 1
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "110",
+      "item_value": 9315440438884,
+      "sign": 1,
+      "parent_item_id": "100",
+      "level": 2,
+      "item_display": 2
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "111",
+      "item_value": 6725619929289,
+      "sign": 1,
+      "parent_item_id": "110",
+      "level": 3,
+      "item_display": 3
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "112",
+      "item_value": 2589820509595,
+      "sign": 1,
+      "parent_item_id": "110",
+      "level": 3,
+      "item_display": 4
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "120",
+      "item_value": 21785213686808,
+      "sign": 1,
+      "parent_item_id": "100",
+      "level": 2,
+      "item_display": 5
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "123",
+      "item_value": 21785213686808,
+      "sign": 1,
+      "parent_item_id": "120",
+      "level": 3,
+      "item_display": 6
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "130",
+      "item_value": 11381523992803,
+      "sign": 1,
+      "parent_item_id": "100",
+      "level": 2,
+      "item_display": 7
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "131",
+      "item_value": 10537019113380,
+      "sign": 1,
+      "parent_item_id": "130",
+      "level": 3,
+      "item_display": 8
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "132",
+      "item_value": 610379845664,
+      "sign": 1,
+      "parent_item_id": "130",
+      "level": 3,
+      "item_display": 9
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "134",
+      "item_value": 136097256629,
+      "sign": 1,
+      "parent_item_id": "130",
+      "level": 3,
+      "item_display": 10
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "135",
+      "item_value": 9808117590,
+      "sign": 1,
+      "parent_item_id": "130",
+      "level": 3,
+      "item_display": 11
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "136",
+      "item_value": 707751585399,
+      "sign": 1,
+      "parent_item_id": "130",
+      "level": 3,
+      "item_display": 12
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "137",
+      "item_value": 619531925859,
+      "sign": -1,
+      "parent_item_id": "130",
+      "level": 3,
+      "item_display": 13
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "140",
+      "item_value": 1856756949030,
+      "sign": 1,
+      "parent_item_id": "100",
+      "level": 2,
+      "item_display": 14
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "141",
+      "item_value": 1990224486513,
+      "sign": 1,
+      "parent_item_id": "140",
+      "level": 3,
+      "item_display": 15
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "149",
+      "item_value": 133467537483,
+      "sign": -1,
+      "parent_item_id": "140",
+      "level": 3,
+      "item_display": 16
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "150",
+      "item_value": 1197007778928,
+      "sign": 1,
+      "parent_item_id": "100",
+      "level": 2,
+      "item_display": 17
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "151",
+      "item_value": 479707218558,
+      "sign": 1,
+      "parent_item_id": "150",
+      "level": 3,
+      "item_display": 18
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "152",
+      "item_value": 648697117785,
+      "sign": 1,
+      "parent_item_id": "150",
+      "level": 3,
+      "item_display": 19
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "153",
+      "item_value": 68603442585,
+      "sign": 1,
+      "parent_item_id": "150",
+      "level": 3,
+      "item_display": 20
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "200",
+      "item_value": 26464052832167,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 21
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "210",
+      "item_value": 331646166008,
+      "sign": 1,
+      "parent_item_id": "200",
+      "level": 2,
+      "item_display": 22
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "215",
+      "item_value": 2509722351,
+      "sign": 1,
+      "parent_item_id": "210",
+      "level": 3,
+      "item_display": 23
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "216",
+      "item_value": 381508926294,
+      "sign": 1,
+      "parent_item_id": "210",
+      "level": 3,
+      "item_display": 24
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "219",
+      "item_value": 52372482637,
+      "sign": -1,
+      "parent_item_id": "210",
+      "level": 3,
+      "item_display": 25
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "220",
+      "item_value": 14816131186204,
+      "sign": 1,
+      "parent_item_id": "200",
+      "level": 2,
+      "item_display": 26
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "221",
+      "item_value": 12774567961718,
+      "sign": 1,
+      "parent_item_id": "220",
+      "level": 3,
+      "item_display": 27
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "222",
+      "item_value": 24457733666511,
+      "sign": 1,
+      "parent_item_id": "220",
+      "level": 3,
+      "item_display": 28
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "223",
+      "item_value": 11683165704793,
+      "sign": -1,
+      "parent_item_id": "220",
+      "level": 3,
+      "item_display": 29
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "224",
+      "item_value": 2042708364,
+      "sign": 1,
+      "parent_item_id": "220",
+      "level": 3,
+      "item_display": 30
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "225",
+      "item_value": 5716034788,
+      "sign": 1,
+      "parent_item_id": "220",
+      "level": 3,
+      "item_display": 31
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "226",
+      "item_value": 3673326424,
+      "sign": -1,
+      "parent_item_id": "220",
+      "level": 3,
+      "item_display": 32
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "227",
+      "item_value": 2039520516122,
+      "sign": 1,
+      "parent_item_id": "220",
+      "level": 3,
+      "item_display": 33
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "228",
+      "item_value": 3656302027788,
+      "sign": 1,
+      "parent_item_id": "220",
+      "level": 3,
+      "item_display": 34
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "229",
+      "item_value": 1616781511666,
+      "sign": -1,
+      "parent_item_id": "220",
+      "level": 3,
+      "item_display": 35
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "240",
+      "item_value": 2559766724411,
+      "sign": 1,
+      "parent_item_id": "200",
+      "level": 2,
+      "item_display": 36
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "242",
+      "item_value": 2559766724411,
+      "sign": 1,
+      "parent_item_id": "240",
+      "level": 3,
+      "item_display": 37
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "250",
+      "item_value": 3318095237260,
+      "sign": 1,
+      "parent_item_id": "200",
+      "level": 2,
+      "item_display": 38
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "252",
+      "item_value": 2281222436752,
+      "sign": 1,
+      "parent_item_id": "250",
+      "level": 3,
+      "item_display": 39
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "253",
+      "item_value": 3393737969842,
+      "sign": 1,
+      "parent_item_id": "250",
+      "level": 3,
+      "item_display": 40
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "254",
+      "item_value": 2357065169334,
+      "sign": -1,
+      "parent_item_id": "250",
+      "level": 3,
+      "item_display": 41
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "255",
+      "item_value": 200000000,
+      "sign": 1,
+      "parent_item_id": "250",
+      "level": 3,
+      "item_display": 42
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "260",
+      "item_value": 5438413518284,
+      "sign": 1,
+      "parent_item_id": "200",
+      "level": 2,
+      "item_display": 43
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "261",
+      "item_value": 3765187625417,
+      "sign": 1,
+      "parent_item_id": "260",
+      "level": 3,
+      "item_display": 44
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "262",
+      "item_value": 575767686189,
+      "sign": 1,
+      "parent_item_id": "260",
+      "level": 3,
+      "item_display": 45
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "269",
+      "item_value": 1097458206678,
+      "sign": 1,
+      "parent_item_id": "260",
+      "level": 3,
+      "item_display": 46
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "270",
+      "item_value": 71999995678620,
+      "sign": 1,
+      "parent_item_id": "200",
+      "level": 2,
+      "item_display": 47
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "300",
+      "item_value": 36272455573820,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 48
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "310",
+      "item_value": 34836184067740,
+      "sign": 1,
+      "parent_item_id": "300",
+      "level": 2,
+      "item_display": 49
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "311",
+      "item_value": 4423912840298,
+      "sign": 1,
+      "parent_item_id": "310",
+      "level": 3,
+      "item_display": 50
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "312",
+      "item_value": 562066755666,
+      "sign": 1,
+      "parent_item_id": "310",
+      "level": 3,
+      "item_display": 51
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "313",
+      "item_value": 2298821801748,
+      "sign": 1,
+      "parent_item_id": "310",
+      "level": 3,
+      "item_display": 52
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "314",
+      "item_value": 4341013546853,
+      "sign": 1,
+      "parent_item_id": "310",
+      "level": 3,
+      "item_display": 53
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "315",
+      "item_value": 1241089122260,
+      "sign": 1,
+      "parent_item_id": "310",
+      "level": 3,
+      "item_display": 54
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "317",
+      "item_value": 92738882375,
+      "sign": 1,
+      "parent_item_id": "310",
+      "level": 3,
+      "item_display": 55
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "318",
+      "item_value": 4224649366399,
+      "sign": 1,
+      "parent_item_id": "310",
+      "level": 3,
+      "item_display": 56
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "319",
+      "item_value": 874015837328,
+      "sign": 1,
+      "parent_item_id": "310",
+      "level": 3,
+      "item_display": 57
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "320",
+      "item_value": 14446238451323,
+      "sign": 1,
+      "parent_item_id": "300",
+      "level": 2,
+      "item_display": 58
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "321",
+      "item_value": 496600145127,
+      "sign": 1,
+      "parent_item_id": "320",
+      "level": 3,
+      "item_display": 59
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "322",
+      "item_value": 1835037318363,
+      "sign": 1,
+      "parent_item_id": "320",
+      "level": 3,
+      "item_display": 60
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "330",
+      "item_value": 1436271506080,
+      "sign": 1,
+      "parent_item_id": "300",
+      "level": 2,
+      "item_display": 61
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "336",
+      "item_value": 131344534204,
+      "sign": 1,
+      "parent_item_id": "330",
+      "level": 3,
+      "item_display": 62
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "337",
+      "item_value": 183788442785,
+      "sign": 1,
+      "parent_item_id": "330",
+      "level": 3,
+      "item_display": 63
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "338",
+      "item_value": 501115537075,
+      "sign": 1,
+      "parent_item_id": "330",
+      "level": 3,
+      "item_display": 64
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "341",
+      "item_value": 356966680614,
+      "sign": 1,
+      "parent_item_id": "300",
+      "level": 2,
+      "item_display": 65
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "342",
+      "item_value": 262864215119,
+      "sign": 1,
+      "parent_item_id": "300",
+      "level": 2,
+      "item_display": 66
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "343",
+      "item_value": 192096283,
+      "sign": 1,
+      "parent_item_id": "300",
+      "level": 2,
+      "item_display": 67
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "400",
+      "item_value": 35727540104800,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 68
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "410",
+      "item_value": 35724790104800,
+      "sign": 1,
+      "parent_item_id": "400",
+      "level": 2,
+      "item_display": 69
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "411",
+      "item_value": 14710691830000,
+      "sign": 1,
+      "parent_item_id": "410",
+      "level": 3,
+      "item_display": 70
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "411a",
+      "item_value": 14710691830000,
+      "sign": 1,
+      "parent_item_id": "411",
+      "level": 4,
+      "item_display": 71
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "412",
+      "item_value": 49713213411,
+      "sign": 1,
+      "parent_item_id": "410",
+      "level": 3,
+      "item_display": 72
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "414",
+      "item_value": 1929012703454,
+      "sign": 1,
+      "parent_item_id": "410",
+      "level": 3,
+      "item_display": 73
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "417",
+      "item_value": 49485560860,
+      "sign": -1,
+      "parent_item_id": "410",
+      "level": 3,
+      "item_display": 74
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "418",
+      "item_value": 2033289141535,
+      "sign": 1,
+      "parent_item_id": "410",
+      "level": 3,
+      "item_display": 75
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "420",
+      "item_value": 87730484825,
+      "sign": 1,
+      "parent_item_id": "400",
+      "level": 2,
+      "item_display": 76
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "421",
+      "item_value": 11030528671431,
+      "sign": 1,
+      "parent_item_id": "420",
+      "level": 3,
+      "item_display": 77
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "421a",
+      "item_value": 5458228109134,
+      "sign": 1,
+      "parent_item_id": "421",
+      "level": 4,
+      "item_display": 78
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "421b",
+      "item_value": 5572300562297,
+      "sign": 1,
+      "parent_item_id": "421",
+      "level": 4,
+      "item_display": 79
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "429",
+      "item_value": 5933309621004,
+      "sign": 1,
+      "parent_item_id": "420",
+      "level": 3,
+      "item_display": 80
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "430",
+      "item_value": 2750000000,
+      "sign": 1,
+      "parent_item_id": "400",
+      "level": 2,
+      "item_display": 81
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "431",
+      "item_value": 2750000000,
+      "sign": 1,
+      "parent_item_id": "430",
+      "level": 3,
+      "item_display": 82
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "440",
+      "item_value": 71999995678620,
+      "sign": 1,
+      "parent_item_id": "400",
+      "level": 2,
+      "item_display": 83
+    }
+  ],
+  "income_statement_items": [
+    {
+      "report_id": 1,
+      "item_name": "Doanh thu bán hàng và cung cấp dịch vụ",
+      "item_code": "01",
+      "item_value": 62962652134635,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 1
+    },
+    {
+      "report_id": 1,
+      "item_name": "Các khoản giảm trừ doanh thu",
+      "item_code": "02",
+      "item_value": 113857783268,
+      "sign": 1,
+      "parent_item_id": "01",
+      "level": 2,
+      "item_display": 2
+    },
+    {
+      "report_id": 1,
+      "item_name": "Doanh thu thuần về bán hàng và cung cấp dịch vụ (10 = 01 – 02)",
+      "item_code": "10",
+      "item_value": 62848794351367,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 3
+    },
+    {
+      "report_id": 1,
+      "item_name": "Giá vốn hàng bán và dịch vụ cung cấp",
+      "item_code": "11",
+      "item_value": 39150445981451,
+      "sign": 1,
+      "parent_item_id": "10",
+      "level": 2,
+      "item_display": 4
+    },
+    {
+      "report_id": 1,
+      "item_name": "Lợi nhuận gộp về bán hàng và cung cấp dịch vụ (20 = 10 – 11)",
+      "item_code": "20",
+      "item_value": 23698348369916,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 5
+    },
+    {
+      "report_id": 1,
+      "item_name": "Doanh thu hoạt động tài chính",
+      "item_code": "21",
+      "item_value": 1935749115305,
+      "sign": 1,
+      "parent_item_id": "20",
+      "level": 2,
+      "item_display": 6
+    },
+    {
+      "report_id": 1,
+      "item_name": "Chi phí tài chính",
+      "item_code": "22",
+      "item_value": 1811547381981,
+      "sign": 1,
+      "parent_item_id": "21",
+      "level": 3,
+      "item_display": 7
+    },
+    {
+      "report_id": 1,
+      "item_name": "- Trong đó: Chi phí lãi vay",
+      "item_code": "23",
+      "item_value": 551639361786,
+      "sign": 1,
+      "parent_item_id": "22",
+      "level": 4,
+      "item_display": 8
+    },
+    {
+      "report_id": 1,
+      "item_name": "Phần lãi trong công ty liên doanh, liên kết",
+      "item_code": "24",
+      "item_value": 392531256272,
+      "sign": 1,
+      "parent_item_id": "23",
+      "level": 5,
+      "item_display": 9
+    },
+    {
+      "report_id": 1,
+      "item_name": "Chi phí bán hàng",
+      "item_code": "25",
+      "item_value": 6115961971783,
+      "sign": 1,
+      "parent_item_id": "24",
+      "level": 6,
+      "item_display": 10
+    },
+    {
+      "report_id": 1,
+      "item_name": "Chi phí quản lý doanh nghiệp",
+      "item_code": "26",
+      "item_value": 7074038614774,
+      "sign": 1,
+      "parent_item_id": "25",
+      "level": 7,
+      "item_display": 11
+    },
+    {
+      "report_id": 1,
+      "item_name": "Lợi nhuận thuần từ hoạt động kinh doanh (30 = 20 + 21 – 22 + 24 – 25 – 26)",
+      "item_code": "30",
+      "item_value": 11025080772955,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 12
+    },
+    {
+      "report_id": 1,
+      "item_name": "Thu nhập khác",
+      "item_code": "31",
+      "item_value": 175450599740,
+      "sign": 1,
+      "parent_item_id": "30",
+      "level": 2,
+      "item_display": 13
+    },
+    {
+      "report_id": 1,
+      "item_name": "Chi phí khác",
+      "item_code": "32",
+      "item_value": 130864954876,
+      "sign": 1,
+      "parent_item_id": "31",
+      "level": 3,
+      "item_display": 14
+    },
+    {
+      "report_id": 1,
+      "item_name": "Lợi nhuận khác (40 = 31 – 32)",
+      "item_code": "40",
+      "item_value": 44585644864,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 15
+    },
+    {
+      "report_id": 1,
+      "item_name": "Tổng lợi nhuận kế toán trước thuế (50 = 30 + 40)",
+      "item_code": "50",
+      "item_value": 11069666417819,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 16
+    },
+    {
+      "report_id": 1,
+      "item_name": "Chi phí thuế thu nhập doanh nghiệp (\"TNDN\") hiện hành",
+      "item_code": "51",
+      "item_value": 1922927614658,
+      "sign": 1,
+      "parent_item_id": "50",
+      "level": 2,
+      "item_display": 17
+    },
+    {
+      "report_id": 1,
+      "item_name": "Thu nhập thuế TNDN hoãn lại",
+      "item_code": "52",
+      "item_value": 280683727283,
+      "sign": -1,
+      "parent_item_id": "51",
+      "level": 3,
+      "item_display": 18
+    },
+    {
+      "report_id": 1,
+      "item_name": "Lợi nhuận sau thuế TNDN (60 = 50 – 51 – 52) Phân bổ cho:",
+      "item_code": "60",
+      "item_value": 9427422530444,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 19
+    },
+    {
+      "report_id": 1,
+      "item_name": "Cổ đông của công ty mẹ",
+      "item_code": "61",
+      "item_value": 7856767812178,
+      "sign": 1,
+      "parent_item_id": "60",
+      "level": 2,
+      "item_display": 20
+    },
+    {
+      "report_id": 1,
+      "item_name": "Cổ đông không kiểm soát",
+      "item_code": "62",
+      "item_value": 1570654718266,
+      "sign": 1,
+      "parent_item_id": "61",
+      "level": 3,
+      "item_display": 21
+    },
+    {
+      "report_id": 1,
+      "item_name": "Lãi cơ bản trên cổ phiếu",
+      "item_code": "70",
+      "item_value": 4944,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 22
+    },
+    {
+      "report_id": 1,
+      "item_name": "Lãi suy giảm trên cổ phiếu",
+      "item_code": "71",
+      "item_value": 4944,
+      "sign": 1,
+      "parent_item_id": "70",
+      "level": 2,
+      "item_display": 23
+    }
+  ],
+  "cash_flow_items": [
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "01",
+      "item_value": 11069666417819,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 1
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "02",
+      "item_value": 2535298475665,
+      "sign": 1,
+      "parent_item_id": "01",
+      "level": 2,
+      "item_display": 2
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "03",
+      "item_value": 1148951390915,
+      "sign": 1,
+      "parent_item_id": "02",
+      "level": 3,
+      "item_display": 3
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "04",
+      "item_value": 46311803197,
+      "sign": 1,
+      "parent_item_id": "03",
+      "level": 4,
+      "item_display": 4
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "05",
+      "item_value": 1725022480893,
+      "sign": -1,
+      "parent_item_id": "04",
+      "level": 5,
+      "item_display": 5
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "06",
+      "item_value": 551639361786,
+      "sign": 1,
+      "parent_item_id": "05",
+      "level": 6,
+      "item_display": 6
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "08",
+      "item_value": 13626844968489,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 7
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "09",
+      "item_value": 1913663012505,
+      "sign": -1,
+      "parent_item_id": "08",
+      "level": 2,
+      "item_display": 8
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "10",
+      "item_value": 265267561842,
+      "sign": -1,
+      "parent_item_id": "09",
+      "level": 3,
+      "item_display": 9
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "11",
+      "item_value": 2875571263689,
+      "sign": 1,
+      "parent_item_id": "10",
+      "level": 4,
+      "item_display": 10
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "12",
+      "item_value": 393964502357,
+      "sign": -1,
+      "parent_item_id": "11",
+      "level": 5,
+      "item_display": 11
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "14",
+      "item_value": 607154747076,
+      "sign": -1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 12
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "15",
+      "item_value": 1209921507569,
+      "sign": -1,
+      "parent_item_id": "14",
+      "level": 2,
+      "item_display": 13
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "17",
+      "item_value": 408667711961,
+      "sign": -1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 14
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "20",
+      "item_value": 11703777188868,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 15
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "21",
+      "item_value": 3275312325702,
+      "sign": -1,
+      "parent_item_id": "20",
+      "level": 2,
+      "item_display": 16
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "22",
+      "item_value": 14227383215,
+      "sign": 1,
+      "parent_item_id": "21",
+      "level": 3,
+      "item_display": 17
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "23",
+      "item_value": 41956569113369,
+      "sign": -1,
+      "parent_item_id": "22",
+      "level": 4,
+      "item_display": 18
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "24",
+      "item_value": 36283758374630,
+      "sign": 1,
+      "parent_item_id": "23",
+      "level": 5,
+      "item_display": 19
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "25",
+      "item_value": 1106193484800,
+      "sign": -1,
+      "parent_item_id": "24",
+      "level": 6,
+      "item_display": 20
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "26",
+      "item_value": 48102486048,
+      "sign": 1,
+      "parent_item_id": "25",
+      "level": 7,
+      "item_display": 21
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "27",
+      "item_value": 1530174506877,
+      "sign": 1,
+      "parent_item_id": "26",
+      "level": 8,
+      "item_display": 22
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "30",
+      "item_value": 8461812173101,
+      "sign": -1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 23
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "31",
+      "item_value": 163342989874,
+      "sign": 1,
+      "parent_item_id": "30",
+      "level": 2,
+      "item_display": 24
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "33",
+      "item_value": 30946282706201,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 25
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "34",
+      "item_value": 30013226682923,
+      "sign": -1,
+      "parent_item_id": "33",
+      "level": 2,
+      "item_display": 26
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "35",
+      "item_value": 2305346865,
+      "sign": -1,
+      "parent_item_id": "34",
+      "level": 3,
+      "item_display": 27
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "36",
+      "item_value": 3291859792121,
+      "sign": -1,
+      "parent_item_id": "35",
+      "level": 4,
+      "item_display": 28
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "40",
+      "item_value": 2197766125834,
+      "sign": -1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 29
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "50",
+      "item_value": 1044198889933,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 30
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "60",
+      "item_value": 4,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 31
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "61",
+      "item_value": 7915134270,
+      "sign": -1,
+      "parent_item_id": "60",
+      "level": 2,
+      "item_display": 32
+    },
+    {
+      "report_id": 1,
+      "item_name": "",
+      "item_code": "70",
+      "item_value": 4,
+      "sign": 1,
+      "parent_item_id": null,
+      "level": 1,
+      "item_display": 33
+    }
+  ]
+}
